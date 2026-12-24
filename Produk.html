@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk - PIKRI STORE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="nav">
+    <div>
+        <a href="index.html">Home</a>
+        <a href="produk.html" class="active">Produk</a>
+        <a href="kontak.html">Kontak</a>
+    </div>
+
+    <div class="cart-icon" onclick="toggleCart()">
+        🛒 Keranjang (<span id="cart-count">0</span>)
+    </div>
+</nav>
+
+<!-- ISI PRODUK -->
+<div class="produk-wrapper">
+
+    <h2 class="produk-judul">Semua Produk PIKRI STORE</h2>
+
+    <div class="produk-list">
+
+        <!-- PRODUK 1 -->
+        <div class="produk-card">
+            <img src="images/produk1.jpg" alt="Kaos Polo Kera Hitam" class="produk-img">
+            <span class="badge-diskon">DISKON 20%</span>
+            <p class="nama">Kaos Polo Kera Hitam</p>
+            <p class="harga-asli">Rp150.000</p>
+            <p class="harga-diskon">Rp120.000</p>
+            <button class="cart-btn" onclick="addToCart('Kaos Polo Kera Hitam', 120000)">
+                Beli Sekarang 🛒
+            </button>
+        </div>
+
+        <!-- PRODUK 2 -->
+        <div class="produk-card">
+            <img src="images/produk2.jpg" alt="Polo Shirt Guccir" class="produk-img">
+            <span class="badge-diskon">DISKON 15%</span>
+            <p class="nama">Polo Shirt Guccir</p>
+            <p class="harga-asli">Rp200.000</p>
+            <p class="harga-diskon">Rp170.000</p>
+            <button class="cart-btn" onclick="addToCart('Polo Shirt Guccir', 170000)">
+                Beli Sekarang 🛒
+            </button>
+        </div>
+
+        <!-- PRODUK 3 -->
+        <div class="produk-card">
+            <img src="images/produk3.jpg" alt="Kemeja Hitam" class="produk-img">
+            <span class="badge-diskon">DISKON 10%</span>
+            <p class="nama">Kemeja Hitam</p>
+            <p class="harga-asli">Rp180.000</p>
+            <p class="harga-diskon">Rp162.000</p>
+            <button class="cart-btn" onclick="addToCart('Kemeja Hitam', 162000)">
+                Beli Sekarang 🛒
+            </button>
+        </div>
+
+        <!-- PRODUK 4 -->
+        <div class="produk-card">
+            <img src="images/produk4.jpg" alt="OLIKE TWS" class="produk-img">
+            <span class="badge-diskon">DISKON 10%</span>
+            <p class="nama">OLIKE TWS</p>
+            <p class="harga-asli">Rp80.000</p>
+            <p class="harga-diskon">Rp72.000</p>
+            <button class="cart-btn" onclick="addToCart('OLIKE TWS', 72000)">
+                Beli Sekarang 🛒
+            </button>
+        </div>
+
+        <!-- PRODUK 5 -->
+        <div class="produk-card">
+            <img src="images/produk5.jpg" alt="P39 Earphone Bluetooth" class="produk-img">
+            <span class="badge-diskon">DISKON 15%</span>
+            <p class="nama">P39 Earphone Bluetooth</p>
+            <p class="harga-asli">Rp50.000</p>
+            <p class="harga-diskon">Rp42.500</p>
+            <button class="cart-btn" onclick="addToCart('P39 Earphone Bluetooth', 42500)">
+                Beli Sekarang 🛒
+            </button>
+        </div>
+
+        <!-- PRODUK 6 -->
+        <div class="produk-card">
+            <img src="images/produk6.jpg" alt="Headshet Sport" class="produk-img">
+            <span class="badge-diskon">DISKON 5%</span>
+            <p class="nama">Headshet Sport</p>
+            <p class="harga-asli">Rp45.000</p>
+            <p class="harga-diskon">Rp42.750</p>
+            <button class="cart-btn" onclick="addToCart('Headshet Sport', 42750)">
+                Beli Sekarang 🛒
+            </button>
+        </div>
+
+        <!-- PRODUK 7 -->
+        <div class="produk-card">
+            <img src="images/produk7.jpg" alt="Topi NY" class="produk-img">
+            <span class="badge-diskon">DISKON 50%</span>
+            <p class="nama">Topi NY</p>
+            <p class="harga-asli">Rp90.000</p>
+            <p class="harga-diskon">Rp45.000</p>
+            <button class="cart-btn" onclick="addToCart('Topi NY', 45000)">
+                Beli Sekarang 🛒
+            </button>
+        </div>
+
+        <!-- PRODUK 8 -->
+        <div class="produk-card">
+            <img src="images/produk8.jpg" alt="Kalung Titanium" class="produk-img">
+            <span class="badge-diskon">DISKON 10%</span>
+            <p class="nama">Kalung Titanium</p>
+            <p class="harga-asli">Rp30.000</p>
+            <p class="harga-diskon">Rp27.000</p>
+            <button class="cart-btn" onclick="addToCart('Kalung Titanium', 27000)">
+                Beli Sekarang 🛒
+            </button>
+        </div>
+
+        <!-- PRODUK 9 -->
+        <div class="produk-card">
+            <img src="images/produk9.jpg" alt="Cincin Couple" class="produk-img">
+            <span class="badge-diskon">DISKON 50%</span>
+            <p class="nama">Cincin Couple</p>
+            <p class="harga-asli">Rp80.000</p>
+            <p class="harga-diskon">Rp40.000</p>
+            <button class="cart-btn" onclick="addToCart('Cincin Couple', 40000)">
+                Beli Sekarang 🛒
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<!-- POPUP KERANJANG -->
+<div class="cart-popup" id="cartPopup">
+    <h3>Keranjang Belanja</h3>
+
+    <ul id="cartItems"></ul>
+
+    <p><b>Total:</b> Rp<span id="cartTotal">0</span></p>
+
+    <button onclick="checkout()">Checkout WhatsApp</button>
+    <button onclick="toggleCart()">Tutup</button>
+</div>
+
+<!-- SCRIPT KERANJANG -->
+<script>
+let cart = [];
+let total = 0;
+
+function addToCart(nama, harga) {
+    cart.push({
+        nama: nama,
+        harga: harga
+    });
+
+    total += harga;
+
+    document.getElementById("cart-count").innerText = cart.length;
+
+    renderCart();
+
+    document.getElementById("cartPopup").style.display = "block";
+}
+
+function renderCart() {
+    const cartItems = document.getElementById("cartItems");
+
+    cartItems.innerHTML = "";
+
+    cart.forEach((item, index) => {
+        const li = document.createElement("li");
+
+        li.innerHTML = `
+            ${item.nama} - Rp${item.harga.toLocaleString("id-ID")}
+            <button onclick="removeItem(${index})">Hapus</button>
+        `;
+
+        cartItems.appendChild(li);
+    });
+
+    document.getElementById("cartTotal").innerText =
+        total.toLocaleString("id-ID");
+}
+
+function removeItem(index) {
+    total -= cart[index].harga;
+
+    cart.splice(index, 1);
+
+    document.getElementById("cart-count").innerText = cart.length;
+
+    renderCart();
+}
+
+function toggleCart() {
+    const popup = document.getElementById("cartPopup");
+
+    popup.style.display =
+        popup.style.display === "block" ? "none" : "block";
+}
+
+function checkout() {
+    if (cart.length === 0) {
+        alert("Keranjang masih kosong!");
+        return;
+    }
+
+    let pesan = "Halo PIKRI STORE, saya ingin memesan:%0A%0A";
+
+    cart.forEach((item, index) => {
+        pesan += `${index + 1}. ${item.nama} - Rp${item.harga.toLocaleString("id-ID")}%0A`;
+    });
+
+    pesan += `%0ATotal: Rp${total.toLocaleString("id-ID")}`;
+
+    const noWA = "6282211997035";
+
+    window.open(
+        `https://wa.me/${noWA}?text=${pesan}`,
+        "_blank"
+    );
+}
+</script>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>&copy; 2026 PIKRI STORE.</p>
+</footer>
+
+</body>
+</html>
